@@ -1,0 +1,4 @@
+Flask==3.0.3
+joblib==1.4.2
+nltk==3.9.1
+scikit-learn==1.6.1
